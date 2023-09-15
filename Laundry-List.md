@@ -6,5 +6,5 @@
 | Add Debugging Output for KMP Algorithm Implementation | Place flags and relevant conditional output for debugging in the KMP Algorithm Implementation. | N/A | TBA
 | Refactor Main Driver Functionality as "search" operation | By request, refactor the main functionality of the substring program into a unique operation, called "search", which will look for the first instance of a substring in a file of text, if one exists. | N/A | TBA
 | Add "searchall" operation | Create a second operation, "searchall", which looks for all substring matches in the provided source file, if any exist. | N/A | TBA
-| Implement Boyer-Moore Algorithm | TBA | N/A | TBA
-| Implement Rabin-Karp Algorithm | TBA | N/A | TBA
+| Implement Boyer-Moore Algorithm (?) | TBA | N/A | TBA
+| Implement Rabin-Karp Algorithm (?) | TBA | N/A | TBA
