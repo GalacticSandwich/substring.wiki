@@ -1,4 +1,4 @@
-| Task | Description | Date Completed | Relevant Branch(es)
+| Task | Description | Date Completed | Relevant Issue(s)/Branch(es)
 | --- | --- | --- | ---
 | ~Implement Knuth-Morris-Pratt Algorithm~ | Use the string-matching function definition to implement the KMP Algorithm, which precomputes shift values using a prefix table, which is generated beforehand, and uses these to shift substrings forward when searching for matches in a superstring. | 9/8/23 | N/A
 | ~Update Code Documentation~ | Add comments to outstanding code, and to header files. | 9/12/23 | N/A
