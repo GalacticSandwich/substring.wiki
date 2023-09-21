@@ -8,5 +8,7 @@
 | ~Add "searchall" operation~ | Create a second operation, "searchall", which looks for all substring matches in the provided source file, if any exist. | 9/19/23 | #5
 | Adapt C strstr() to work with function definitions | Adapt the C Standard Library function strstr() and the algorithm it uses to search to work with the driver application, so it can be tested against the KMP Implementation | N/A | TBA
 | Add verbose output to support full match line display | Add code to allow verbose output to show the line of occurrence for each match found by search and searchall | N/A | TBA
+| Write bash/shell tests for the driver application and algorithm code | Use shell scripting to write tests for algorithms implemented and for speed/performance comparisons | N/A | TBA
+| Add local test inputs to the repo (?) | TBA | N/A | TBA
 | Implement Boyer-Moore Algorithm (?) | TBA | N/A | TBA
 | Implement Rabin-Karp Algorithm (?) | TBA | N/A | TBA
