@@ -6,9 +6,9 @@
 | 4 | ~Add Debugging Output for KMP Algorithm Implementation~ | Place flags and relevant conditional output for debugging in the KMP Algorithm Implementation. | 9/19/23 | #5
 | 4 | ~Refactor Main Driver Functionality as "search" operation~ | By request, refactor the main functionality of the substring program into a unique operation, called "search", which will look for the first instance of a substring in a file of text, if one exists. | 9/19/23 | #5
 | 4 | ~Add "searchall" operation~ | Create a second operation, "searchall", which looks for all substring matches in the provided source file, if any exist. | 9/19/23 | #5
-| 5 | Adapt C strstr() to work with function definitions | Adapt the C Standard Library function strstr() and the algorithm it uses to search to work with the driver application, so it can be tested against the KMP Implementation | N/A | TBA
+| 5 | ~Adapt C strstr() to work with function definitions~ | Adapt the C Standard Library function strstr() and the algorithm it uses to search to work with the driver application, so it can be tested against the KMP Implementation | 9/22/23 | TBA
+| 5 | ~Add local test inputs to the repo~ | Update the gitignore and allow test text files to be pushed to the repo along with the source code | 9/22/23 | TBA
 | 5 | Add verbose output to support full match line display | Add code to allow verbose output to show the line of occurrence for each match found by search and searchall | N/A | TBA
 | 5 | Write bash/shell tests for the driver application and algorithm code | Use shell scripting to write tests for algorithms implemented and for speed/performance comparisons | N/A | TBA
-| N/A | Add local test inputs to the repo (?) | TBA | N/A | TBA
 | N/A | Implement Boyer-Moore Algorithm (?) | TBA | N/A | TBA
 | N/A | Implement Rabin-Karp Algorithm (?) | TBA | N/A | TBA
