@@ -9,8 +9,8 @@
 | 5 | Code | ~Adapt C strstr() to work with function definitions~ | Adapt the C Standard Library function strstr() and the algorithm it uses to search to work with the driver application, so it can be tested against the KMP Implementation. | 9/22/23 | [#6](https://github.com/GalacticSandwich/substring/pull/6)
 | 5 | Testing | ~Add local test inputs to the repo~ | Update the gitignore and allow test text files to be pushed to the repo along with the source code | 9/22/23 | [#6](https://github.com/GalacticSandwich/substring/pull/6)
 | 6 | N/A | N/A | Midterms Week, No activities planned | N/A | N/A
-| 7 | Docs | ~Update Wiki~ | Update the wiki Laundry List with potential tasks that came up during Midterm Season. | 10/11/23 | [#6](https://github.com/GalacticSandwich/substring/pull/6)
 | 7 | Build | ~Restructure Makefile + Repo~ | Organize the source code and headers into folders, to make the build and project more structured. | 10/11/23 | [#6](https://github.com/GalacticSandwich/substring/pull/6)
+| 7 | Docs | ~Update Wiki~ | Update the wiki Laundry List with potential tasks that came up during Midterm Season. | 10/11/23 | N/A
 | 8 | Code | Create Alternate KMP that uses memchr() | Create an alternation of the KMP Implementation that uses memchr() from the C Standard Library. | TBA | TBA
 | 8(?) | Research | Research more time-efficient String Searching Algorithms | Look and see if there are any more String Searching Algorithms that could be optimal for improving string search in PEXL | TBA | N/A
 | 8(?) | Code | Implement Alternate KMP that doesn't use Heap Memory (?) | See if it is possible to alter the KMP Implementation to not use heap memory, and see if this can speed up the implementation. | TBA | TBA
