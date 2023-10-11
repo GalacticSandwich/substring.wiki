@@ -12,8 +12,8 @@
 | 8 | Create Alternate KMP that uses memchr() | Create an alternation of the KMP Implementation that uses memchr() from the C Standard Library. | TBA | TBA
 | 8(?) | Implement Alternate KMP that doesn't use Heap Memory (?) | See if it is possible to alter the KMP Implementation to not use heap memory, and see if this can speed up the implementation. | TBA | TBA
 | 8(?) | Implement Alternate code that uses C Null-Terminated Strings (?) | Create alternate versions of the code that uses C-Style Null-terminated strings, and see if this can speed up current implementations. | TBA | TBA
-| 8(?) | Implement Rabin-Karp Algorithm | Use the string-matching function definition to implement the Rabin-Karp Algorithm, which uses hashing on sections of the superstring to assume when comparisons with the substring can start, that are the same byte-length as the substring. | N/A | TBA
+| 8(?) | Implement Rabin-Karp Algorithm | Use the string-matching function definition to implement the Rabin-Karp Algorithm, which uses hashing on sections of the superstring to assume when comparisons with the substring can start, that are the same byte-length as the substring. | TBA | TBA
 | ? | Test Algorithm Speeds with Hyperfine | Fetch Hyperfine and use this utility to test the speeds of the candidate algorithms implemented. | TBA | TBA
-| ? | Add verbose output to support full match line display | Add code to allow verbose output to show the line of occurrence for each match found by search and searchall. | N/A | TBA
-| ? | Write bash/shell tests for the driver application and algorithm code | Use shell scripting to write tests for algorithms implemented and for speed/performance comparisons. | N/A | TBA
+| ? | Add verbose output to support full match line display | Add code to allow verbose output to show the line of occurrence for each match found by search and searchall. | TBA | TBA
+| ? | Write bash/shell tests for the driver application and algorithm code | Use shell scripting to write tests for algorithms implemented and for speed/performance comparisons. | TBA | TBA
 | N/A | Implement Boyer-Moore Algorithm (?) | TBA | N/A | TBA
