@@ -11,6 +11,7 @@
 | 6 | N/A | N/A | Midterms Week, No activities planned | N/A | N/A
 | 7 | Docs | ~Update Wiki~ | Update the wiki Laundry List with potential tasks that came up during Midterm Season. | 10/11/23 | N/A
 | 8 | Code | Create Alternate KMP that uses memchr() | Create an alternation of the KMP Implementation that uses memchr() from the C Standard Library. | TBA | TBA
+| 8(?) | Build | Restructure Makefile + Repo | Organize the source code and headers into folders, to make the build and project more structured. | TBA | TBA
 | 8(?) | Research | Research more time-efficient String Searching Algorithms | Look and see if there are any more String Searching Algorithms that could be optimal for improving string search in PEXL | TBA | N/A
 | 8(?) | Code | Implement Alternate KMP that doesn't use Heap Memory (?) | See if it is possible to alter the KMP Implementation to not use heap memory, and see if this can speed up the implementation. | TBA | TBA
 | 8(?) | Code | Implement Alternate code that uses C Null-Terminated Strings (?) | Create alternate versions of the code that uses C-Style Null-terminated strings, and see if this can speed up current implementations. | TBA | TBA
