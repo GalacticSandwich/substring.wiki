@@ -8,6 +8,7 @@
 | 4 | ~Add "searchall" operation~ | Create a second operation, "searchall", which looks for all substring matches in the provided source file, if any exist. | 9/19/23 | #5
 | 5 | ~Adapt C strstr() to work with function definitions~ | Adapt the C Standard Library function strstr() and the algorithm it uses to search to work with the driver application, so it can be tested against the KMP Implementation. | 9/22/23 | TBA
 | 5 | ~Add local test inputs to the repo~ | Update the gitignore and allow test text files to be pushed to the repo along with the source code | 9/22/23 | TBA
+| 6 | N/A | Midterms Week, No activities planned | N/A | N/A
 | 7 | ~Update Wiki~ | Update the wiki Laundry List with potential tasks that came up during Midterm Season. | 10/11/23 | N/A
 | 8 | Create Alternate KMP that uses memchr() | Create an alternation of the KMP Implementation that uses memchr() from the C Standard Library. | TBA | TBA
 | 8(?) | Implement Alternate KMP that doesn't use Heap Memory (?) | See if it is possible to alter the KMP Implementation to not use heap memory, and see if this can speed up the implementation. | TBA | TBA
