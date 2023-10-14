@@ -11,7 +11,7 @@
 | 6 | N/A | N/A | Midterms Week, No activities planned | N/A | N/A
 | 7 | Build | ~Restructure Makefile + Repo~ | Organize the source code and headers into folders, to make the build and project more structured. | 10/11/23 | [#6](https://github.com/GalacticSandwich/substring/pull/6)
 | 7 | Docs | ~Update Wiki~ | Update the wiki Laundry List with potential tasks that came up during Midterm Season. | 10/11/23 | N/A
-| 8 | Code | Add capability to repeat searches to the driver application | Add in the ability to repeat searches using a flag to the driver application, so any preprocessing that needs to be done can be done only one. | TBA | common/i-driver-mods-1
+| 8 | Code | Add capability to repeat searches to the driver application | Add in the ability to repeat searches using a flag to the driver application, so any preprocessing that needs to be done can be done only one. | 10/14/23 | [#7](https://github.com/GalacticSandwich/substring/pull/7), [common/i-driver-mods-1](https://github.com/GalacticSandwich/substring/tree/common/i-driver-mods-1)
 | 8 | Code | Implement Rabin-Karp Algorithm | Use the string-matching function definition to implement the Rabin-Karp Algorithm, which uses hashing on sections of the superstring to assume when comparisons with the substring can start, that are the same byte-length as the substring. | TBA | TBA
 | 8(?) | Code | Create Alternate KMP that uses memchr() | Create an alternation of the KMP Implementation that uses memchr() from the C Standard Library. | TBA | TBA
 | 8(?) | Research | Research more time-efficient String Searching Algorithms | Look and see if there are any more String Searching Algorithms that could be optimal for improving string search in PEXL | TBA | N/A
