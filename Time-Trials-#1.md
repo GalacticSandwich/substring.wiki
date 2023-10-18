@@ -1,4 +1,4 @@
-## Trials Setup
+## Testing Setup
 
 Source Data: data/kjv.txt
 
