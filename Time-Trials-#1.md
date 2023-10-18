@@ -78,34 +78,34 @@ Source Data: data/kjv.txt
 
 | | Knuth-Morris-Pratt | Rabin-Karp (Character Hash) | Rabin Karp (Rabin Fingerprint) | strstr() | memchr() + Brute Force
 | --- | --- | --- | --- | --- | ---
-| Search x100 Runs Time | TBA | TBA | TBA | TBA | TBA
+| Search x100 Runs Time | 0m2.486s, 0m2.473s, 0m0.012s | 0m6.169s, 0m6.158s, 0m0.009s | 0m10.884s, 0m10.878s, 0m0.005s | 0m0.261s, 0m0.245s, 0m0.017s | 0m0.276s, 0m0.256s, 0m0.021s
 | Search Avg. Time/Run | TBA | TBA | TBA | TBA | TBA
-| Searchall x100 Runs Time | TBA | TBA | TBA | TBA | TBA
+| Searchall x100 Runs Time | 0m2.572s, 0m2.547s, 0m0.024s | 0m6.503s, 0m6.481s, 0m0.021s | 0m11.008s, 0m10.995s, 0m0.013s | 0m0.245s, 0m0.236s, 0m0.009s | 0m0.270s, 0m0.257s, 0m0.013s
 | Searchall Avg. Time/Run | TBA | TBA | TBA | TBA | TBA
 
 ## Test Set X - "Herod"
 
 | | Knuth-Morris-Pratt | Rabin-Karp (Character Hash) | Rabin Karp (Rabin Fingerprint) | strstr() | memchr() + Brute Force
 | --- | --- | --- | --- | --- | ---
-| Search x100 Runs Time | TBA | TBA | TBA | TBA | TBA
+| Search x100 Runs Time | 0m2.012s, 0m1.996s, 0m0.013s | 0m5.355s, 0m5.337s, 0m0.017s | 0m9.082s, 0m9.059s, 0m0.021s | 0m0.220s, 0m0.207s, 0m0.013s | 0m0.208s, 0m0.192s, 0m0.017s
 | Search Avg. Time/Run | TBA | TBA | TBA | TBA | TBA
-| Searchall x100 Runs Time | TBA | TBA | TBA | TBA | TBA
+| Searchall x100 Runs Time | 0m2.651s, 0m2.609s, 0m0.040s | 0m6.869s, 0m6.837s, 0m0.028s | 0m12.188s, 0m12.153s, 0m0.033s | 0m0.379s, 0m0.260s, 0m0.082s | 0m0.382s, 0m0.268s, 0m0.053s
 | Searchall Avg. Time/Run | TBA | TBA | TBA | TBA | TBA
 
 ## Test Set XI - "Gabriel"
 
 | | Knuth-Morris-Pratt | Rabin-Karp (Character Hash) | Rabin Karp (Rabin Fingerprint) | strstr() | memchr() + Brute Force
 | --- | --- | --- | --- | --- | ---
-| Search x100 Runs Time | TBA | TBA | TBA | TBA | TBA
+| Search x100 Runs Time | 0m1.789s, 0m1.781s, 0m0.008s | 0m5.538s, 0m5.520s, 0m0.017s | 0m12.144s, 0m12.106s, 0m0.037s | 0m0.219s, 0m0.211s, 0m0.009s | 0m0.202s, 0m0.198s, 0m0.005s
 | Search Avg. Time/Run | TBA | TBA | TBA | TBA | TBA
-| Searchall x100 Runs Time | TBA | TBA | TBA | TBA | TBA
+| Searchall x100 Runs Time | 0m2.502s, 0m2.482s, 0m0.020s | 0m7.706s, 0m7.681s, 0m0.021s | 0m17.426s, 0m17.385s, 0m0.032s | 0m0.268s, 0m0.256s, 0m0.013s | 0m0.237s, 0m0.216s, 0m0.021s
 | Searchall Avg. Time/Run | TBA | TBA | TBA | TBA | TBA
 
 ## Test Set XII - "Amen"
 
 | | Knuth-Morris-Pratt | Rabin-Karp (Character Hash) | Rabin Karp (Rabin Fingerprint) | strstr() | memchr() + Brute Force
 | --- | --- | --- | --- | --- | ---
-| Search x100 Runs Time | TBA | TBA | TBA | TBA | TBA
+| Search x100 Runs Time | 0m0.439s, 0m0.418s, 0m0.021s | 0m1.049s, 0m1.036s, 0m0.013s | 0m1.950s, 0m1.925s, 0m0.025s | 0m0.153s, 0m0.125s, 0m0.029s | 0m0.158s, 0m0.150s, 0m0.009s
 | Search Avg. Time/Run | TBA | TBA | TBA | TBA | TBA
-| Searchall x100 Runs Time | TBA | TBA | TBA | TBA | TBA
+| Searchall x100 Runs Time | 0m2.605s, 0m2.548s, 0m0.057s | 0m7.906s, 0m7.786s, 0m0.112s | 0m14.363s, 0m14.226s, 0m0.129s | 0m0.478s, 0m0.341s, 0m0.061s | 0m0.575s, 0m0.465s, 0m0.060s
 | Searchall Avg. Time/Run | TBA | TBA | TBA | TBA | TBA
