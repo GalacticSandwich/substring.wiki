@@ -2,6 +2,8 @@
 
 Source Text: kjv.txt
 
+These tests were conducted using the bash "time" utility, and the raw output has been copied into each section of the tables below.
+
 ## Test Set I - "@the"
 
 Number of Substrings: 0
