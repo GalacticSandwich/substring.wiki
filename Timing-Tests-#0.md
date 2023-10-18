@@ -8,7 +8,7 @@ These tests were conducted using the bash "time" utility, and the raw output has
 
 Number of Substrings: 0
 
-|  | Knuth-Morris-Pratt | Rabin-Karp (Character Hash) | Rabin-Karp (Rolling Hash) | strstr() | memchr() 
+|  | Knuth-Morris-Pratt | Rabin-Karp (Character Hash) | Rabin-Karp (Rabin Fingerprint) | strstr() | memchr() + Brute Force
 | --- | --- | --- | --- | --- | ---
 | Run 0 | 0m0.147s, 0m0.146s, 0m0.000s | 0m0.193s, 0m0.177s, 0m0.016s | 0m0.203s, 0m0.203s, 0m0.000s | 0m0.136s, 0m0.124s, 0m0.012s | 0m0.142s, 0m0.128s, 0m0.013s
 | Run 1 | 0m0.148s, 0m0.136s, 0m0.012s | 0m0.174s, 0m0.165s, 0m0.009s | 0m0.206s, 0m0.185s, 0m0.020s | 0m0.139s, 0m0.131s, 0m0.008s | 0m0.137s, 0m0.129s, 0m0.008s
@@ -21,7 +21,7 @@ Number of Substrings: 0
 
 Number of Substrings: 2
 
-|  | Knuth-Morris-Pratt | Rabin-Karp (Character Hash) | Rabin-Karp (Rolling Hash) | strstr() | memchr() 
+|  | Knuth-Morris-Pratt | Rabin-Karp (Character Hash) | Rabin-Karp (Rabin Fingerprint) | strstr() | memchr() + Brute Force
 | --- | --- | --- | --- | --- | ---
 | Run 0 | 0m0.152s, 0m0.147s, 0m0.005s | 0m0.211s, 0m0.203s, 0m0.008s | 0m0.335s, 0m0.322s, 0m0.013s | 0m0.142s, 0m0.126s, 0m0.016s | 0m0.142s, 0m0.129s, 0m0.013s
 | Run 1 | 0m0.159s, 0m0.146s, 0m0.012s | 0m0.228s, 0m0.216s, 0m0.012s | 0m0.349s, 0m0.324s, 0m0.024s | 0m0.157s, 0m0.152s, 0m0.004s | 0m0.154s, 0m0.146s, 0m0.009s
@@ -34,7 +34,7 @@ Number of Substrings: 2
 
 Number of Substrings: 4
 
-|  | Knuth-Morris-Pratt | Rabin-Karp (Character Hash) | Rabin-Karp (Rolling Hash) | strstr() | memchr() 
+|  | Knuth-Morris-Pratt | Rabin-Karp (Character Hash) | Rabin-Karp (Rabin Fingerprint) | strstr() | memchr() + Brute Force
 | --- | --- | --- | --- | --- | ---
 | Run 0 | 0m0.146s, 0m0.139s, 0m0.008s | 0m0.185s, 0m0.174s, 0m0.012s | 0m0.227s, 0m0.207s, 0m0.021s | 0m0.143s, 0m0.127s, 0m0.016s | 0m0.134s, 0m0.118s, 0m0.016s
 | Run 1 | 0m0.147s, 0m0.139s, 0m0.008s | 0m0.193s, 0m0.173s, 0m0.020s | 0m0.225s, 0m0.213s, 0m0.012s | 0m0.153s, 0m0.137s, 0m0.017s | 0m0.158s, 0m0.144s, 0m0.013s
@@ -47,7 +47,7 @@ Number of Substrings: 4
 
 Number of Substrings: 61
 
-|  | Knuth-Morris-Pratt | Rabin-Karp (Character Hash) | Rabin-Karp (Rolling Hash) | strstr() | memchr() 
+|  | Knuth-Morris-Pratt | Rabin-Karp (Character Hash) | Rabin-Karp (Rabin Fingerprint) | strstr() | memchr() + Brute Force
 | --- | --- | --- | --- | --- | ---
 | Run 0 | 0m0.179s, 0m0.162s, 0m0.017s | 0m0.248s, 0m0.228s, 0m0.020s | 0m0.275s, 0m0.266s, 0m0.008s | 0m0.141s, 0m0.116s, 0m0.024s | 0m0.159s, 0m0.146s, 0m0.013s
 | Run 1 | 0m0.172s, 0m0.152s, 0m0.020s | 0m0.202s, 0m0.194s, 0m0.008s | 0m0.269s, 0m0.264s, 0m0.005s | 0m0.159s, 0m0.131s, 0m0.029s | 0m0.153s, 0m0.143s, 0m0.009s
