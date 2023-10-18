@@ -4,6 +4,8 @@ Source Data: data/kjv.txt
 
 ## Test Set I - "@the"
 
+No. of Substrings: 0
+
 | | Knuth-Morris-Pratt | Rabin-Karp (Character Hash) | Rabin Karp (Rabin Fingerprint) | strstr() | memchr() + Brute Force
 | --- | --- | --- | --- | --- | ---
 | Search x100 Runs Time | 0m2.510s, 0m2.498s, 0m0.012s | 0m6.330s, 0m6.314s, 0m0.016s | 0m9.063s, 0m9.047s, 0m0.012s | 0m0.229s, 0m0.216s, 0m0.013s | 0m0.222s, 0m0.210s, 0m0.012s
@@ -12,6 +14,8 @@ Source Data: data/kjv.txt
 | Searchall Avg. Time/Run | TBA | TBA | TBA | TBA | TBA
 
 ## Test Set II - "Seth"
+
+No. of Substrings: 9
 
 | | Knuth-Morris-Pratt | Rabin-Karp (Character Hash) | Rabin Karp (Rabin Fingerprint) | strstr() | memchr() + Brute Force
 | --- | --- | --- | --- | --- | ---
@@ -22,6 +26,8 @@ Source Data: data/kjv.txt
 
 ## Test Set III - "Tubalcain"
 
+No. of Substrings: 2
+
 | | Knuth-Morris-Pratt | Rabin-Karp (Character Hash) | Rabin Karp (Rabin Fingerprint) | strstr() | memchr() + Brute Force
 | --- | --- | --- | --- | --- | ---
 | Search x100 Runs Time | 0m0.143s, 0m0.138s, 0m0.005s | 0m0.201s, 0m0.193s, 0m0.008s | 0m0.245s, 0m0.225s, 0m0.020s | 0m0.152s, 0m0.144s, 0m0.009s | 0m0.154s, 0m0.145s, 0m0.009s
@@ -30,6 +36,8 @@ Source Data: data/kjv.txt
 | Searchall Avg. Time/Run | TBA | TBA | TBA | TBA | TBA
 
 ## Test Set IV - "Adam"
+
+No. of Substrings: 33
 
 | | Knuth-Morris-Pratt | Rabin-Karp (Character Hash) | Rabin Karp (Rabin Fingerprint) | strstr() | memchr() + Brute Force
 | --- | --- | --- | --- | --- | ---
@@ -40,6 +48,8 @@ Source Data: data/kjv.txt
 
 ## Test Set V - "Abram"
 
+No. of Substrings: 61
+
 | | Knuth-Morris-Pratt | Rabin-Karp (Character Hash) | Rabin Karp (Rabin Fingerprint) | strstr() | memchr() + Brute Force
 | --- | --- | --- | --- | --- | ---
 | Search x100 Runs Time | 0m0.148s, 0m0.127s, 0m0.022s | 0m0.210s, 0m0.198s, 0m0.013s | 0m0.292s, 0m0.276s, 0m0.017s | 0m0.137s, 0m0.129s, 0m0.008s | 0m0.137s, 0m0.126s, 0m0.012s
@@ -48,6 +58,8 @@ Source Data: data/kjv.txt
 | Searchall Avg. Time/Run | TBA | TBA | TBA | TBA | TBA
 
 ## Test Set VI - "Selah"
+
+No. of Substrings: 76
 
 | | Knuth-Morris-Pratt | Rabin-Karp (Character Hash) | Rabin Karp (Rabin Fingerprint) | strstr() | memchr() + Brute Force
 | --- | --- | --- | --- | --- | ---
@@ -58,6 +70,8 @@ Source Data: data/kjv.txt
 
 ## Test Set VII - "Ebenezer"
 
+No. of Substrings: 3
+
 | | Knuth-Morris-Pratt | Rabin-Karp (Character Hash) | Rabin Karp (Rabin Fingerprint) | strstr() | memchr() + Brute Force
 | --- | --- | --- | --- | --- | ---
 | Search x100 Runs Time | 0m0.686s, 0m0.670s, 0m0.017s | 0m2.769s, 0m2.753s, 0m0.013s | 0m6.004s, 0m5.980s, 0m0.020s | 0m0.188s, 0m0.172s, 0m0.016s | 0m0.174s, 0m0.169s, 0m0.004s
@@ -66,6 +80,8 @@ Source Data: data/kjv.txt
 | Searchall Avg. Time/Run | TBA | TBA | TBA | TBA | TBA
 
 ## Test Set VIII - "Mephibosheth"
+
+No. of Substrings: 15
 
 | | Knuth-Morris-Pratt | Rabin-Karp (Character Hash) | Rabin Karp (Rabin Fingerprint) | strstr() | memchr() + Brute Force
 | --- | --- | --- | --- | --- | ---
@@ -76,6 +92,8 @@ Source Data: data/kjv.txt
 
 ## Test Set IX - "Omega"
 
+No. of Substrings: 4
+
 | | Knuth-Morris-Pratt | Rabin-Karp (Character Hash) | Rabin Karp (Rabin Fingerprint) | strstr() | memchr() + Brute Force
 | --- | --- | --- | --- | --- | ---
 | Search x100 Runs Time | 0m2.486s, 0m2.473s, 0m0.012s | 0m6.169s, 0m6.158s, 0m0.009s | 0m10.884s, 0m10.878s, 0m0.005s | 0m0.261s, 0m0.245s, 0m0.017s | 0m0.276s, 0m0.256s, 0m0.021s
@@ -84,6 +102,8 @@ Source Data: data/kjv.txt
 | Searchall Avg. Time/Run | TBA | TBA | TBA | TBA | TBA
 
 ## Test Set X - "Herod"
+
+No. of Substrings: 54
 
 | | Knuth-Morris-Pratt | Rabin-Karp (Character Hash) | Rabin Karp (Rabin Fingerprint) | strstr() | memchr() + Brute Force
 | --- | --- | --- | --- | --- | ---
@@ -94,6 +114,8 @@ Source Data: data/kjv.txt
 
 ## Test Set XI - "Gabriel"
 
+No. of Substrings: 4
+
 | | Knuth-Morris-Pratt | Rabin-Karp (Character Hash) | Rabin Karp (Rabin Fingerprint) | strstr() | memchr() + Brute Force
 | --- | --- | --- | --- | --- | ---
 | Search x100 Runs Time | 0m1.789s, 0m1.781s, 0m0.008s | 0m5.538s, 0m5.520s, 0m0.017s | 0m12.144s, 0m12.106s, 0m0.037s | 0m0.219s, 0m0.211s, 0m0.009s | 0m0.202s, 0m0.198s, 0m0.005s
@@ -102,6 +124,8 @@ Source Data: data/kjv.txt
 | Searchall Avg. Time/Run | TBA | TBA | TBA | TBA | TBA
 
 ## Test Set XII - "Amen"
+
+No. of Substrings: 78
 
 | | Knuth-Morris-Pratt | Rabin-Karp (Character Hash) | Rabin Karp (Rabin Fingerprint) | strstr() | memchr() + Brute Force
 | --- | --- | --- | --- | --- | ---
