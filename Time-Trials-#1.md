@@ -2,6 +2,8 @@
 
 Source Data: data/kjv.txt
 
+These tests were performed using the bash "time" utility, in conjunction with the flag "-i 100" set on the driver program with every run of each algorithm implementation/adaptation. 
+
 ## Test Set I - "@the"
 
 No. of Substrings: 0
